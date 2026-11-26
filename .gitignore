@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.workspace
+Project Backups/
